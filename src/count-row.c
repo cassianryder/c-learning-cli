@@ -1,5 +1,5 @@
 #include <stdio.h>
-int main (){
+int count_row_main() {
   int c , nl;
 
   nl = 0;

@@ -2,7 +2,7 @@
 #include <unistd.h>
 #include <sys/wait.h>
 
-int main() {
+int user_main() {
     int process_count = 0;
     printf("开始创建子进程，即将达到上限...\n");
 

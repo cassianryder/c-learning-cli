@@ -1,5 +1,5 @@
 #include <stdio.h>
- int  main() {
+ int fahr_main() {
     int fahr , celsius;
     int lower ,upper ,step;
 
@@ -14,4 +14,5 @@
     fahr = fahr + step;
 
   }
+  return 0;
 }

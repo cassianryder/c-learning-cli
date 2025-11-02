@@ -1,6 +1,5 @@
 #include <stdio.h>
-int main ()
-{
+int count_char_1_main() {
  long nc ;
 
   nc = 0;
@@ -8,4 +7,5 @@ int main ()
     ++nc;
   printf("%1ld\n",nc);
 
+  return 0;
 }

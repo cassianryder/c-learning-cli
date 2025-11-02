@@ -1,5 +1,5 @@
 #include <stdio.h>
-int main (){
+int copy_1_main() {
   int c ;
   while ((c = getchar()) != EOF)
     putchar(c);
@@ -7,4 +7,5 @@ int main (){
 
 
 
+  return 0;
 }

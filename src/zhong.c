@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main() {
+int zhong_main() {
     char grid[9][9];
     int n = 9;
     int mid = n / 2;

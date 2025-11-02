@@ -1,5 +1,5 @@
 #include <stdio.h>
-int main (){
+int copy_main() {
   int c ;
 
   c = getchar();
@@ -12,4 +12,5 @@ int main (){
 
 
 
+  return 0;
 }

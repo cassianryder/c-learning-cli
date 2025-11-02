@@ -1,5 +1,5 @@
 #include <stdio.h>
-int main (){
+int count_char_2_main() {
   double nc;
 
   for(nc=0 ; getchar() != EOF ; ++nc);

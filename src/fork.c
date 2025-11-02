@@ -3,7 +3,7 @@
 #include <sys/types.h>
 #include <sys/wait.h>
 
-int main() {
+int fork_main() {
     pid_t pid = fork();
 
     if (pid == 0) { // 子进程

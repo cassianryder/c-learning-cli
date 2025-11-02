@@ -4,7 +4,7 @@
 #define upper 300
 #define step 20
 
-int main (){
+int fahr_define_main() {
    int fahr ;
    
     for (fahr = lower ;fahr <= 300 ; fahr = fahr + 20)
@@ -14,4 +14,5 @@ int main (){
 
 
 
+  return 0;
 }

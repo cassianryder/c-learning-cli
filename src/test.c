@@ -5,7 +5,7 @@ void greet(int number) {
     printf("Greeting number: %d\n", number);
 }
 
-int main() {
+int test_main() {
     printf("Process ID: %d\n", getpid());
     printf("Waiting for debugger to attach. Press Enter to continue...\n");
     getchar(); // Program will pause here

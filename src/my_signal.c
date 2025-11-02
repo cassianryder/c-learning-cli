@@ -6,7 +6,7 @@ void handle_sigint(int sig) {
     printf("\nCaught signal %d (SIGINT). I refuse to die!\n", sig);
 }
 
-int main() {
+int signal_main() {
     signal(SIGINT, handle_sigint);
     printf("PID: %d. Try to stop me with Ctrl+C.\n", getpid());
     while(1) {
